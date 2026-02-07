@@ -1,0 +1,66 @@
+/* General Styles */
+body {
+      font-family: 'Arial', sans-serif;
+      background-color: #90b7aa;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+  }
+  
+  .dashboard-container {
+      text-align: center;
+      background-color: #ffffff;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      max-width: 800px;
+      width: 100%;
+  }
+  
+  h1 {
+      color: #2c3e50;
+      margin-bottom: 40px;
+      font-size: 2.5rem;
+  }
+  
+  /* Button Grid */
+  .button-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+  }
+  
+  /* Dashboard Buttons */
+  .dashboard-button {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+      background-color: #056159;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 10px;
+      transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+  }
+  
+  .dashboard-button:hover {
+      background-color: #29b993;
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(52, 152, 219, 0.4);
+  }
+  
+  .dashboard-button i {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+  }
+  
+  .dashboard-button span {
+      font-size: 1.2rem;
+      font-weight: bold;
+  }
+  
